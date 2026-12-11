@@ -1,0 +1,5 @@
+node_modules/
+signing/
+android/keystore.properties
+*.jks
+descargas/

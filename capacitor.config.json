@@ -1,0 +1,17 @@
+{
+  "appId": "com.newplayerone.happynest",
+  "appName": "Happy Nest",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#ffe9f1",
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

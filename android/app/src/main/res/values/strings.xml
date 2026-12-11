@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Happy Nest</string>
+    <string name="title_activity_main">Happy Nest</string>
+    <string name="package_name">com.newplayerone.happynest</string>
+    <string name="custom_url_scheme">com.newplayerone.happynest</string>
+</resources>
